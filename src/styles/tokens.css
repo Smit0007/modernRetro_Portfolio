@@ -1,0 +1,47 @@
+:root {
+  /* Core Palette — Warm Editorial Engineering */
+  --bg-parchment: #f5eddc;
+  --bg-parchment-deep: #eae0cd;
+  --bg-cream: #faf5ea;
+  --ink-espresso: #18140f;
+  --ink-espresso-soft: #241e17;
+  --ink-body: #393129;
+  --ink-muted: #685e52;
+  --ink-on-dark: #f5eddc;
+  --ink-on-dark-muted: rgba(245, 237, 220, 0.72);
+
+  /* Accents & Surfaces */
+  --accent-terracotta: #a95032;
+  --accent-terracotta-dark: #8c4128;
+  --accent-terracotta-soft: rgba(169, 80, 50, 0.12);
+  --surface-olive: #625e42;
+  --surface-olive-deep: #4e4b34;
+  --surface-sand: #e7ddd0;
+
+  /* Borders */
+  --border-hairline: rgba(24, 20, 15, 0.14);
+  --border-strong: rgba(24, 20, 15, 0.28);
+  --border-light: rgba(245, 237, 220, 0.18);
+
+  /* Typography */
+  --font-display: 'Manrope', 'DM Sans', sans-serif;
+  --font-condensed: 'DM Sans', 'Manrope', sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-script: 'Caveat', cursive;
+
+  /* Radii */
+  --radius-panel: 24px;
+  --radius-nav: 16px;
+  --radius-card: 18px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-max: 1180px;
+  --section-gap: clamp(3.4rem, 6vw, 5.25rem);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 180ms;
+  --t-med: 340ms;
+}
