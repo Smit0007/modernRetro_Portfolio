@@ -4,6 +4,7 @@ import CustomCursor from './components/CustomCursor.jsx';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import Projects from './components/Projects.jsx';
+import NotableWork from './components/NotableWork.jsx';
 import Skills from './components/Skills.jsx';
 import Experience from './components/Experience.jsx';
 import About from './components/About.jsx';
@@ -23,6 +24,9 @@ export default function App() {
         <Hero />
         <div className="reveal">
           <Projects />
+        </div>
+        <div className="reveal">
+          <NotableWork />
         </div>
         <div className="reveal">
           <Skills />

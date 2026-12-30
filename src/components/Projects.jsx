@@ -94,17 +94,19 @@ export default function Projects() {
             )}
 
             <div className="project-links">
-              <a
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary"
-              >
-                <span>View Live Project</span>
-                <span className="btn-icon-circle">
-                  <ArrowRight size={13} />
-                </span>
-              </a>
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary"
+                >
+                  <span>View Live Project</span>
+                  <span className="btn-icon-circle">
+                    <ArrowRight size={13} />
+                  </span>
+                </a>
+              )}
               <a
                 href={project.githubUrl}
                 target="_blank"

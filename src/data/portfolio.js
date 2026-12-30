@@ -6,7 +6,7 @@
 export const PROFILE = {
   brandName: 'Smit',
   initials: 'SV',
-  resumeUrl: '/resume.pdf',
+  resumeUrl: '/Smit_Resume.pdf',
   roleLabel: 'MATHEMATICS & COMPUTING ENGINEERING',
   headlineLine1: 'BUILDING',
   headlineAccent: 'INTELLIGENT',
@@ -66,7 +66,7 @@ export const PROJECTS = [
     ],
     screenshot: '/images/projects/raglab.png',
     urlLabel: 'raglab.example.com',
-    liveUrl: 'https://example.com',
+    liveUrl: '',
     githubUrl: 'https://github.com/yourusername/raglab',
     accent: '#b6532c',
   },
@@ -98,6 +98,36 @@ export const PROJECTS = [
     liveUrl: 'https://example.com',
     githubUrl: 'https://github.com/yourusername/agentforge',
     accent: '#67664b',
+  },
+];
+
+export const NOTABLE_WORK = [
+  {
+    id: 'lab-made-diamond',
+    title: 'LabMadeDiamond',
+    category: 'Project',
+    description:
+      'Full-stack B2B diamond inventory and quotation platform with catalog filtering, quote request flows, approval workflows, and Excel batch uploads.',
+    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS', 'Docker'],
+    url: 'https://github.com/Smit0007/LabMadeDiamond',
+  },
+  {
+    id: 'smart-traffic-density-control',
+    title: 'Smart Traffic Density Control',
+    category: 'Project',
+    description:
+      'Real-time computer vision system using YOLO and Haar cascade fallback to count vehicles across lanes and dynamically optimize signal timing.',
+    tags: ['Python', 'YOLO', 'Computer Vision'],
+    url: 'https://github.com/Smit0007/smart-traffic-density-control',
+  },
+  {
+    id: 'libredb-studio',
+    title: 'LibreDB Studio',
+    category: 'Open Source',
+    description:
+      'Resolved 3 issues: migrated provider SDK to 0.6.0 (#3615), fixed OIDC X-Forwarded-Host/Proto header injection (#2270), and enabled SQL Server SELECT TOP inline editing (#2265).',
+    tags: ['Open Source', 'Security', 'SQL Server', 'SDK'],
+    url: 'https://github.com/Smit0007/libredb-studio',
   },
 ];
 

@@ -679,6 +679,87 @@ button {
   background: var(--accent-terracotta-soft);
 }
 
+/* Other Notable Work — Compact 3x2 Editorial Grid */
+.notable-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.35rem);
+}
+
+.notable-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  background: var(--bg-cream);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  padding: 1.2rem 1.3rem;
+  box-shadow: 0 8px 22px rgba(24, 20, 15, 0.035);
+  transition: transform 360ms var(--ease-out-expo),
+    border-color 320ms ease,
+    box-shadow 360ms var(--ease-out-expo);
+}
+
+.notable-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: 0 16px 34px rgba(24, 20, 15, 0.08);
+}
+
+.notable-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.notable-category {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-terracotta);
+}
+
+.notable-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-espresso);
+  transition: color 280ms ease, transform 280ms var(--ease-out-expo);
+}
+
+.notable-link:hover {
+  color: var(--accent-terracotta);
+  transform: translateX(2px);
+}
+
+.notable-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--ink-espresso);
+  margin: 0;
+}
+
+.notable-description {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.52;
+  color: var(--ink-body);
+  flex: 1;
+}
+
+.notable-tags {
+  margin-top: 0.35rem;
+}
+
 .highlight-dot {
   width: 8px;
   height: 8px;
@@ -1034,7 +1115,8 @@ button {
     order: initial;
   }
 
-  .skills-grid {
+  .skills-grid,
+  .notable-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -1072,7 +1154,8 @@ button {
     display: none;
   }
 
-  .skills-grid {
+  .skills-grid,
+  .notable-grid {
     grid-template-columns: 1fr;
   }
 
